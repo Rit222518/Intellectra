@@ -1,0 +1,54 @@
+{
+  "SDE": {
+    "Beginner": {
+      "Week 1": ["Time & Space Complexity", "Arrays & Strings: 10 problems", "Set up LeetCode + GitHub"],
+      "Week 2": ["Linked List & Stacks", "Recursion basics", "5 recursion problems"],
+      "Week 3": ["Queues/HashMap/Sets", "Intro Trees", "Tree traversals"],
+      "Week 4": ["Binary Search & Heaps", "5 medium problems", "Mock 1"],
+      "Week 5": ["Graphs: BFS/DFS", "Topological sort", "Mock 2"],
+      "Week 6": ["Review + 2 mocks", "Behavioral prep (STAR)", "Projects polishing"]
+    },
+    "Intermediate": {
+      "Week 1": ["Dynamic Programming: 5 patterns", "Sliding Window"],
+      "Week 2": ["System Design Basics", "Design TinyURL, Rate Limiter"],
+      "Week 3": ["Concurrency basics", "Project: chat app (high level)"],
+      "Week 4": ["Advanced Graphs", "Trie & Union-Find", "Mock interviews"]
+    }
+  },
+  "Data Scientist": {
+    "Beginner": {
+      "Week 1": ["Python (Pandas/Numpy)", "Mini clean-up project"],
+      "Week 2": ["EDA + Visualization (Matplotlib/Seaborn)", "Kaggle EDA"],
+      "Week 3": ["Stats: distribution, correlation", "Mini quiz"],
+      "Week 4": ["ML intro (LR/KNN)", "First model + report"],
+      "Week 5": ["Unsupervised Learning", "Clustering project"]
+    }
+  },
+  "Data Engineer": {
+    "Beginner": {
+      "Week 1": ["SQL deep dive", "Schema design basics"],
+      "Week 2": ["ETL with Python", "Intro to Airflow"],
+      "Week 3": ["Spark basics", "Batch vs Streaming"],
+      "Week 4": ["Cloud DW: Snowflake/Redshift/BigQuery", "Build small pipeline"],
+      "Week 5": ["Data Modeling", "Advanced ETL patterns"]
+    }
+  },
+  "Business Analyst": {
+    "Beginner": {
+      "Week 1": ["Excel (VLOOKUP, Pivots, Charts)"],
+      "Week 2": ["SQL (SELECT/JOIN/GROUP BY)", "LeetCode SQL practice"],
+      "Week 3": ["Power BI/Tableau dashboard"],
+      "Week 4": ["Case studies + Estimation", "Mock interview"],
+      "Week 5": ["Advanced Visualization", "Storytelling with data"]
+    }
+  },
+  "QA Engineer": {
+    "Beginner": {
+      "Week 1": ["Manual testing basics", "Bug lifecycle"],
+      "Week 2": ["Selenium + Python", "5 automation scripts"],
+      "Week 3": ["API testing (Postman)"],
+      "Week 4": ["Perf testing (JMeter intro)"],
+      "Week 5": ["CI/CD Integration", "Test frameworks"]
+    }
+  }
+}

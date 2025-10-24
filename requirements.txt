@@ -1,0 +1,8 @@
+Flask
+Flask-Cors
+streamlit
+requests
+pdfminer.six
+python-docx
+openai>=1.0.0
+graphviz

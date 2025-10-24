@@ -1,0 +1,186 @@
+{
+  "Amazon": {
+    "SDE": {
+      "Coding": [
+        { "title": "Two Sum", "link": "https://leetcode.com/problems/two-sum/" },
+        { "title": "LRU Cache", "link": "https://leetcode.com/problems/lru-cache/" },
+        { "title": "Longest Substring Without Repeating Characters", "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/" },
+        { "title": "Invert Binary Tree", "link": "https://leetcode.com/problems/invert-binary-tree/" },
+        { "title": "Product of Array Except Self", "link": "https://leetcode.com/problems/product-of-array-except-self/" }
+      ],
+      "System Design": [
+        { "title": "Design URL Shortener", "link": "https://www.gyanblog.com/system-design/system-design-url-shortener-like-tinyurl-bitly/" },
+        { "title": "Design Notification Service", "link": "https://medium.com/system-designing/notification-system-design-6f7f0e6f9e2a" },
+        { "title": "Design Amazon Locker", "link": "https://www.youtube.com/watch?v=4oB11cP6H9M" }
+      ],
+      "HR": [
+        {
+          "question": "Tell me about a time you disagreed with your manager.",
+          "answer": "Use STAR. Situation/Task: disagreement on release scope. Action: gathered metrics, proposed scoped A/B rollout aligned to 'Have Backbone; Disagree and Commit'. Result: safer release, 2% conversion lift."
+        },
+        {
+          "question": "Describe a time you raised the bar on quality.",
+          "answer": "Explain measurable impact (e.g., added CI tests, reduced defects by 30%). Tie to customer obsession."
+        },
+        {
+          "question": "Tell me about a time you took a calculated risk.",
+          "answer": "STAR: Situation with uncertain tech, action: prototyped and mitigated risks, result: successful launch ahead of schedule."
+        }
+      ]
+    },
+    "Intern": {
+      "Coding": [
+        { "title": "Valid Parentheses", "link": "https://leetcode.com/problems/valid-parentheses/" },
+        { "title": "Merge Two Sorted Lists", "link": "https://leetcode.com/problems/merge-two-sorted-lists/" },
+        { "title": "Remove Duplicates from Sorted Array", "link": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/" }
+      ],
+      "HR": [
+        {
+          "question": "Why Amazon?",
+          "answer": "Reference leadership principles and the scale of customer impact. Personalize with a product story."
+        },
+        {
+          "question": "Describe a challenging project from school.",
+          "answer": "Focus on problem-solving, teamwork, and what you learned."
+        }
+      ]
+    }
+  },
+
+  "Google": {
+    "SWE": {
+      "Coding": [
+        { "title": "Median of Two Sorted Arrays", "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/" },
+        { "title": "Word Ladder", "link": "https://leetcode.com/problems/word-ladder/" },
+        { "title": "Binary Tree Zigzag Level Order Traversal", "link": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/" },
+        { "title": "Longest Palindromic Substring", "link": "https://leetcode.com/problems/longest-palindromic-substring/" },
+        { "title": "Trapping Rain Water", "link": "https://leetcode.com/problems/trapping-rain-water/" }
+      ],
+      "System Design": [
+        { "title": "Design Google Docs (collaborative editing)", "link": "https://www.youtube.com/watch?v=O2vU1P7-5nE" },
+        { "title": "Design Web Crawler", "link": "https://leetcode.com/discuss/interview-question/system-design/124676/system-design-web-crawler" },
+        { "title": "Design Search Autocomplete", "link": "https://www.youtube.com/watch?v=as7Gkm7Y7h4" }
+      ],
+      "HR": [
+        {
+          "question": "Tell me about a time you solved an ambiguous problem.",
+          "answer": "Show data gathering, fast prototypes, clear success criteria, stakeholder alignment, measurable outcome."
+        },
+        {
+          "question": "Why Google?",
+          "answer": "Discuss innovation, impact at scale, and alignment with your technical passions."
+        }
+      ]
+    }
+  },
+
+  "Microsoft": {
+    "Software Engineer": {
+      "Coding": [
+        { "title": "Rotate Image", "link": "https://leetcode.com/problems/rotate-image/" },
+        { "title": "Kth Largest Element in an Array", "link": "https://leetcode.com/problems/kth-largest-element-in-an-array/" },
+        { "title": "Min Stack", "link": "https://leetcode.com/problems/min-stack/" },
+        { "title": "Spiral Matrix", "link": "https://leetcode.com/problems/spiral-matrix/" }
+      ],
+      "System Design": [
+        { "title": "Design OneDrive", "link": "https://bytebytego.com/courses/system-design/onedrive-and-google-drive" },
+        { "title": "Design Calendar", "link": "https://leetcode.com/discuss/interview-question/system-design/125014/system-design-uber-scheduling-calendar" },
+        { "title": "Design Elevator System", "link": "https://www.youtube.com/watch?v=2pddf8GAYnI" }
+      ],
+      "HR": [
+        {
+          "question": "Tell me about a project you’re proud of.",
+          "answer": "Focus on business impact, your technical leadership, trade-offs, and learning. Include numbers."
+        },
+        {
+          "question": "How do you stay updated with technology?",
+          "answer": "Mention blogs, conferences, personal projects, and how you've applied new learnings."
+        }
+      ]
+    }
+  },
+
+  "Meta": {
+    "SWE": {
+      "Coding": [
+        { "title": "Serialize and Deserialize Binary Tree", "link": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/" },
+        { "title": "Random Pick with Weight", "link": "https://leetcode.com/problems/random-pick-with-weight/" },
+        { "title": "Subarray Sum Equals K", "link": "https://leetcode.com/problems/subarray-sum-equals-k/" }
+      ],
+      "System Design": [
+        { "title": "Design News Feed", "link": "https://www.youtube.com/watch?v=9Wwq2SOoG0Y" },
+        { "title": "Design Messenger", "link": "https://www.youtube.com/watch?v=dtKciwkSIc0" }
+      ],
+      "HR": [
+        {
+          "question": "How do you handle feedback?",
+          "answer": "Show growth mindset. Example of critical feedback → action → improved outcome."
+        },
+        {
+          "question": "Tell me about a time you failed.",
+          "answer": "STAR: What happened, what you learned, how you improved in future situations."
+        }
+      ]
+    }
+  },
+
+  "Infosys": {
+    "System Engineer": {
+      "Coding": [
+        { "title": "GCD of Two Numbers", "link": "https://www.geeksforgeeks.org/c-program-find-gcd-hcf-two-numbers/" },
+        { "title": "Palindrome String", "link": "https://leetcode.com/problems/valid-palindrome/" },
+        { "title": "Fibonacci Sequence", "link": "https://leetcode.com/problems/fibonacci-number/" }
+      ],
+      "HR": [
+        {
+          "question": "Why Infosys?",
+          "answer": "Talk about training culture, engineering breadth, and learning opportunities; connect to your goals."
+        },
+        {
+          "question": "Where do you see yourself in 5 years?",
+          "answer": "Align with company growth, like leading teams or specializing in cloud tech."
+        }
+      ]
+    }
+  },
+
+  "TCS": {
+    "Ninja": {
+      "Aptitude": [
+        { "title": "Series & Progressions Practice", "link": "https://www.geeksforgeeks.org/aptitude-questions-and-answers/" },
+        { "title": "Time & Work Basics", "link": "https://www.indiabix.com/aptitude/time-and-work/" },
+        { "title": "Profit & Loss", "link": "https://www.indiabix.com/aptitude/profit-and-loss/" }
+      ],
+      "HR": [
+        {
+          "question": "Tell me about yourself.",
+          "answer": "60–90 seconds: present role, 2–3 achievements with metrics, target role fit, one personal interest."
+        },
+        {
+          "question": "Strengths and weaknesses?",
+          "answer": "Strengths: technical with examples. Weakness: turn positive, like perfectionism with mitigation."
+        }
+      ]
+    }
+  },
+
+  "Wipro": {
+    "Project Engineer": {
+      "Coding": [
+        { "title": "Anagram Check", "link": "https://leetcode.com/problems/valid-anagram/" },
+        { "title": "Missing Number", "link": "https://leetcode.com/problems/missing-number/" },
+        { "title": "Prime Number Check", "link": "https://www.geeksforgeeks.org/prime-numbers/" }
+      ],
+      "HR": [
+        {
+          "question": "Describe a time you worked in a team.",
+          "answer": "STAR: collaboration, conflict resolution, communication, result."
+        },
+        {
+          "question": "Why Wipro?",
+          "answer": "Highlight global projects, innovation, and career growth opportunities."
+        }
+      ]
+    }
+  }
+}
